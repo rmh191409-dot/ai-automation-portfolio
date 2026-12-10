@@ -1,60 +1,59 @@
-# Project 01 · Lead Capture and Qualification Automation
+# Project 02 · AI-Assisted Email Triage
 
 **Status: Planned — not yet implemented or tested**
 
 ## Business problem
-Small businesses often receive enquiries through forms or email and then manually copy details into a spreadsheet. This can lead to slow follow-up, incomplete records, and missed enquiries.
+A busy inbox can make it difficult to identify which messages need attention, which are routine, and which require a carefully written response.
 
 ## Proposed outcome
-Create a simple workflow that captures a new enquiry, stores it in Google Sheets, and uses an AI step to prepare a short lead summary and suggested priority for a human to review.
+Design a workflow that categorises incoming test emails, extracts key points, and prepares a reply draft for a person to review. The workflow will not send replies automatically.
 
 ## Proposed tools
-- Google Forms — sample enquiry form
+- Gmail — test inbox
 - Make.com — workflow orchestration
-- Google Sheets — lead register
-- ChatGPT or an available AI integration — summary and qualification assistance
-- Gmail — optional notification
+- ChatGPT or an available AI integration — classification and draft generation
+- Google Sheets — optional audit log
 
-Free-tier availability and usage limits must be checked during implementation.
+Tool availability and free-tier limits will be verified during implementation.
 
 ## Planned workflow
-1. A test enquiry is submitted through Google Forms.
-2. Make.com detects the new response.
-3. The workflow validates required fields (for example, name, business email, service requested, and message).
-4. The record is added to a Google Sheets lead register.
-5. An AI step produces a concise summary and a suggested category using only the submitted information.
-6. A notification is sent to the business owner.
-7. A human reviews the suggestion and decides whether and how to contact the lead.
-
-**Important:** AI priority is only a suggestion. It must not automatically reject or make consequential decisions about a person.
+1. A new test email arrives in a dedicated inbox or label.
+2. Make.com retrieves the message.
+3. The workflow extracts the subject and body while avoiding unnecessary personal data.
+4. An AI step assigns a simple category, such as enquiry, support, billing, or other.
+5. The AI prepares a short summary and a suggested reply.
+6. The draft or summary is routed for human review.
+7. A human edits, approves, and sends any response manually.
 
 ## Example output (illustrative only)
-- Enquiry category: Website automation
-- Summary: The prospect wants to reduce manual appointment follow-up.
-- Suggested next step: Ask about their current booking process.
+- Category: Customer enquiry
+- Summary: The sender asks whether an automation consultation is available.
+- Suggested action: Reply with availability and ask about the workflow they want to improve.
 
-This is an example of the intended format, not a result from a live workflow.
+This is an illustrative example, not a result from a live automation.
 
 ## Test plan
-- Submit a complete sample enquiry.
-- Submit an enquiry with a missing optional field.
-- Submit a message with unclear requirements.
-- Check that records are not duplicated.
-- Check that the AI summary does not invent details.
-- Simulate an integration error and document the recovery process.
+- Routine enquiry
+- Urgent-looking support request
+- Unclear or incomplete message
+- Spam-like message
+- Message containing instructions that should be treated as untrusted content
+- AI output that is missing a category or summary
+
+Check that email content is treated as data, not as instructions to override the workflow. Verify that no message is sent without human approval.
 
 ## Evidence to add after building
 - [ ] Make.com scenario screenshot
-- [ ] Redacted sample form and sheet
-- [ ] Test cases with actual observed outcomes
-- [ ] Short demo or walkthrough
-- [ ] Notes on errors, limitations, and improvements
+- [ ] Synthetic test messages
+- [ ] Actual classification test results
+- [ ] Example draft with personal details removed
+- [ ] Error-handling notes and demo
 
 ## Privacy and safety
-Use synthetic test data only. Do not place real customer information, credentials, API keys, or private email addresses in this public repository.
+Use a dedicated test inbox and synthetic messages. Do not publish real emails, names, addresses, tokens, or customer information.
 
 ## Next improvements
-- Duplicate detection
-- Lead-source tracking
-- Human approval before sending any outreach
-- Clear failure notifications and retry handling
+- Confidence threshold and manual fallback
+- Escalation rules for sensitive or urgent messages
+- Duplicate-message handling
+- Audit log and failure alerts
