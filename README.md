@@ -1,59 +1,74 @@
-# Project 02 · AI-Assisted Email Triage
+# AI Automation Portfolio
 
-**Status: Planned — not yet implemented or tested**
+**Muhammad Hussain** · Aspiring Junior AI Automation Specialist  
+**Focus:** Make.com · ChatGPT · Google Sheets · Gmail · No-code workflow automation
 
-## Business problem
-A busy inbox can make it difficult to identify which messages need attention, which are routine, and which require a carefully written response.
+[GitHub Profile](https://github.com/rmh191409-dot) · [LinkedIn](https://www.linkedin.com/in/muhammad-hussain-4bb652258/)
 
-## Proposed outcome
-Design a workflow that categorises incoming test emails, extracts key points, and prepares a reply draft for a person to review. The workflow will not send replies automatically.
+## About
 
-## Proposed tools
-- Gmail — test inbox
-- Make.com — workflow orchestration
-- ChatGPT or an available AI integration — classification and draft generation
-- Google Sheets — optional audit log
+I am building practical skills in AI-assisted workflow automation. My current learning focus is using Make.com and ChatGPT to connect everyday business tools, reduce repetitive manual work, and organise information more efficiently.
 
-Tool availability and free-tier limits will be verified during implementation.
+I am developing this portfolio as a transparent record of my learning, workflow designs, experiments, and completed demonstrations. I do not claim client projects or production deployments that are not documented here.
 
-## Planned workflow
-1. A new test email arrives in a dedicated inbox or label.
-2. Make.com retrieves the message.
-3. The workflow extracts the subject and body while avoiding unnecessary personal data.
-4. An AI step assigns a simple category, such as enquiry, support, billing, or other.
-5. The AI prepares a short summary and a suggested reply.
-6. The draft or summary is routed for human review.
-7. A human edits, approves, and sends any response manually.
+## Current skills and learning areas
 
-## Example output (illustrative only)
-- Category: Customer enquiry
-- Summary: The sender asks whether an automation consultation is available.
-- Suggested action: Reply with availability and ask about the workflow they want to improve.
+- **Make.com:** learning visual scenarios, triggers, actions, filters, routers, and error handling.
+- **ChatGPT:** prompt design, structured outputs, classification, and drafting.
+- **Google Sheets:** organising records and tracking workflow results.
+- **Gmail / Google Forms:** exploring email and form-based business workflows.
+- **Documentation:** writing workflow plans, test cases, limitations, and implementation notes.
 
-This is an illustrative example, not a result from a live automation.
+Skill levels will be updated as I build and test each workflow.
 
-## Test plan
-- Routine enquiry
-- Urgent-looking support request
-- Unclear or incomplete message
-- Spam-like message
-- Message containing instructions that should be treated as untrusted content
-- AI output that is missing a category or summary
+## Portfolio projects
 
-Check that email content is treated as data, not as instructions to override the workflow. Verify that no message is sent without human approval.
+The following are project briefs and planned demonstrations. Each project page explains the intended workflow and what evidence will be added after implementation.
 
-## Evidence to add after building
-- [ ] Make.com scenario screenshot
-- [ ] Synthetic test messages
-- [ ] Actual classification test results
-- [ ] Example draft with personal details removed
-- [ ] Error-handling notes and demo
+| Project | Business use case | Current status |
+|---|---|---|
+| [01 · Lead capture and qualification](projects/01-lead-capture-qualification/README.md) | Capture enquiries, organise lead details, and prepare a qualification summary | Planned |
+| [02 · AI-assisted email triage](projects/02-ai-email-triage/README.md) | Categorise incoming messages and prepare reply drafts for human review | Planned |
+| [03 · Customer support enquiry assistant](projects/03-customer-support-assistant/README.md) | Classify support requests and draft consistent responses | Planned |
 
-## Privacy and safety
-Use a dedicated test inbox and synthetic messages. Do not publish real emails, names, addresses, tokens, or customer information.
+**Status key:** Planned = documented idea, not yet built. In progress = currently being implemented or tested. Completed = working demonstration with evidence and test results.
 
-## Next improvements
-- Confidence threshold and manual fallback
-- Escalation rules for sensitive or urgent messages
-- Duplicate-message handling
-- Audit log and failure alerts
+## Tools
+
+The initial demonstrations are designed around free-tier tools where practical. Availability, quotas, and platform limits may change.
+
+- Make.com
+- ChatGPT
+- Google Sheets
+- Google Forms
+- Gmail
+- GitHub
+
+No API keys, passwords, private customer data, or other secrets should ever be committed to this repository.
+
+## How I document each project
+
+Each project should include:
+1. The business problem and intended outcome.
+2. A workflow diagram or clear step-by-step flow.
+3. Tools and configuration notes.
+4. Sample data that contains no personal information.
+5. Test cases and observed results.
+6. Limitations, error handling, and possible improvements.
+7. Screenshots or a short demo only after the workflow has actually been built and tested.
+
+## Current development plan
+
+1. Build and test the lead-capture workflow.
+2. Document the actual scenario, sample inputs, and test results.
+3. Add screenshots or a demo link after testing.
+4. Build the email-triage demonstration.
+5. Build the customer-support assistant.
+6. Update each project status honestly as evidence is added.
+
+## Contact
+
+- **GitHub:** https://github.com/rmh191409-dot
+- **LinkedIn:** https://www.linkedin.com/in/muhammad-hussain-4bb652258/
+
+I am interested in junior AI automation opportunities, practical collaboration, and learning-focused projects. Based in Pakistan and open to suitable international opportunities.
