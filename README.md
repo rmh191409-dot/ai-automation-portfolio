@@ -26,10 +26,15 @@ All six projects have been built and tested.
 
 #| Project| Business Use Case| Status
 01| Lead Capture & Qualification| Lead capture and qualification workflow| Built & Tested
+
 02| AI-Assisted Email Triage| AI-assisted email triage workflow| Built & Tested
+
 03| Customer Support Enquiry Assistant| AI-assisted customer support enquiry workflow| Built & Tested
+
 04| "AI Appointment Booking Automation" (projects/04-ai-appointment-booking/README.md)| Processes appointment requests and prepares email drafts| Built & Tested
+
 05| "AI-Powered Lead Management" (projects/05-ai-lead-management/README.md)| Analyses leads and prepares personalised follow-up drafts| Built & Tested
+
 06| AI Invoice Processing Automation| Extracts invoice data and prepares review notifications| Built & Tested
 
 Project 04 — AI Appointment Booking Automation
