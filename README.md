@@ -1,74 +1,107 @@
-# AI Automation Portfolio
+AI Automation Portfolio
 
-**Muhammad Hussain** · Aspiring Junior AI Automation Specialist  
-**Focus:** Make.com · ChatGPT · Google Sheets · Gmail · No-code workflow automation
+Muhammad Hussain · Aspiring Junior AI Automation Specialist
+Focus: Make.com · ChatGPT / OpenAI · Google Sheets · Gmail · No-code workflow automation
 
-[GitHub Profile](https://github.com/rmh191409-dot) · [LinkedIn](https://www.linkedin.com/in/muhammad-hussain-4bb652258/)
+"GitHub Profile" (https://github.com/rmh191409-dot) · "LinkedIn" (https://www.linkedin.com/in/muhammad-hussain-4bb652258/)
 
-## About
+About
 
-I am building practical skills in AI-assisted workflow automation. My current learning focus is using Make.com and ChatGPT to connect everyday business tools, reduce repetitive manual work, and organise information more efficiently.
+I build and test practical AI-assisted automation workflows using Make.com and tools such as OpenAI, Google Sheets, and Gmail. My projects focus on reducing repetitive administrative work, organising information, and preparing useful business outputs.
 
-I am developing this portfolio as a transparent record of my learning, workflow designs, experiments, and completed demonstrations. I do not claim client projects or production deployments that are not documented here.
+This repository documents my hands-on learning and portfolio demonstrations. I am developing my professional experience and do not claim client deployments or production implementations.
 
-## Current skills and learning areas
+Skills and Tools
 
-- **Make.com:** learning visual scenarios, triggers, actions, filters, routers, and error handling.
-- **ChatGPT:** prompt design, structured outputs, classification, and drafting.
-- **Google Sheets:** organising records and tracking workflow results.
-- **Gmail / Google Forms:** exploring email and form-based business workflows.
-- **Documentation:** writing workflow plans, test cases, limitations, and implementation notes.
+- Make.com: Building and testing visual automation scenarios.
+- OpenAI / ChatGPT: AI-assisted analysis, classification, and content generation.
+- Google Sheets: Storing, organising, and updating workflow data.
+- Gmail: Preparing email drafts through automated workflows.
+- PDF.co and JSON Parser: Extracting and structuring invoice information.
+- GitHub: Documenting projects and maintaining a public portfolio.
 
-Skill levels will be updated as I build and test each workflow.
+Portfolio Projects
 
-## Portfolio projects
+All six projects have been built and tested.
 
-The following are project briefs and planned demonstrations. Each project page explains the intended workflow and what evidence will be added after implementation.
+#| Project| Business Use Case| Status
+01| Lead Capture & Qualification| Lead capture and qualification workflow| Built & Tested
+02| AI-Assisted Email Triage| AI-assisted email triage workflow| Built & Tested
+03| Customer Support Enquiry Assistant| AI-assisted customer support enquiry workflow| Built & Tested
+04| "AI Appointment Booking Automation" (projects/04-ai-appointment-booking/README.md)| Processes appointment requests and prepares email drafts| Built & Tested
+05| "AI-Powered Lead Management" (projects/05-ai-lead-management/README.md)| Analyses leads and prepares personalised follow-up drafts| Built & Tested
+06| AI Invoice Processing Automation| Extracts invoice data and prepares review notifications| Built & Tested
 
-| Project | Business use case | Current status |
-|---|---|---|
-| [01 · Lead capture and qualification](projects/01-lead-capture-qualification/README.md) | Capture enquiries, organise lead details, and prepare a qualification summary | Planned |
-| [02 · AI-assisted email triage](projects/02-ai-email-triage/README.md) | Categorise incoming messages and prepare reply drafts for human review | Planned |
-| [03 · Customer support enquiry assistant](projects/03-customer-support-assistant/README.md) | Classify support requests and draft consistent responses | Planned |
+Project 04 — AI Appointment Booking Automation
 
-**Status key:** Planned = documented idea, not yet built. In progress = currently being implemented or tested. Completed = working demonstration with evidence and test results.
+Tools: Make.com, Google Sheets, OpenAI, Gmail.
 
-## Tools
+1. Google Sheets watches for new appointment requests.
+2. OpenAI processes appointment information.
+3. Google Sheets updates the appointment record.
+4. Gmail creates an email response draft.
 
-The initial demonstrations are designed around free-tier tools where practical. Availability, quotas, and platform limits may change.
+Limitation: The workflow prepares Gmail drafts. It does not automatically send emails, check live calendar availability, or reserve appointment slots.
 
-- Make.com
-- ChatGPT
-- Google Sheets
-- Google Forms
-- Gmail
-- GitHub
+Project 05 — AI-Powered Lead Management & Automated Follow-Up
 
-No API keys, passwords, private customer data, or other secrets should ever be committed to this repository.
+Tools: Make.com, Google Sheets, OpenAI, Gmail.
 
-## How I document each project
+1. Google Sheets watches for new lead information.
+2. OpenAI analyses lead information.
+3. OpenAI generates personalised follow-up content.
+4. Google Sheets updates the lead record.
+5. OpenAI performs an additional content-processing step.
+6. Gmail prepares a follow-up email draft.
 
-Each project should include:
-1. The business problem and intended outcome.
-2. A workflow diagram or clear step-by-step flow.
-3. Tools and configuration notes.
-4. Sample data that contains no personal information.
-5. Test cases and observed results.
-6. Limitations, error handling, and possible improvements.
-7. Screenshots or a short demo only after the workflow has actually been built and tested.
+Limitation: The workflow prepares Gmail drafts. It does not claim automatic email sending or scheduled follow-ups.
 
-## Current development plan
+Project 06 — AI Invoice Processing Automation
 
-1. Build and test the lead-capture workflow.
-2. Document the actual scenario, sample inputs, and test results.
-3. Add screenshots or a demo link after testing.
-4. Build the email-triage demonstration.
-5. Build the customer-support assistant.
-6. Update each project status honestly as evidence is added.
+Tools: Make.com, Gmail, PDF.co, OpenAI, JSON Parser, Google Sheets.
 
-## Contact
+1. Gmail receives an invoice email with a PDF attachment.
+2. PDF.co extracts information from the PDF.
+3. OpenAI analyses the extracted invoice data.
+4. JSON Parser structures the extracted fields.
+5. Google Sheets stores the invoice details.
+6. Gmail prepares a review notification draft.
 
-- **GitHub:** https://github.com/rmh191409-dot
-- **LinkedIn:** https://www.linkedin.com/in/muhammad-hussain-4bb652258/
+Extracted information includes:
 
-I am interested in junior AI automation opportunities, practical collaboration, and learning-focused projects. Based in Pakistan and open to suitable international opportunities.
+- Invoice number
+- Vendor name
+- Invoice date
+- Due date
+- Total amount and currency
+- Payment status
+- Review status
+
+Limitation: Gmail prepares a review draft; it does not automatically send the notification. Payment status is extracted from invoice information and is not independently verified against a bank or payment provider.
+
+Testing and Documentation
+
+I test the configured workflow steps and document the actual workflow, tools, results, limitations, and possible improvements.
+
+Project-specific screenshots and detailed test evidence should be maintained in their respective project folders.
+
+Next Improvements
+
+- Add consistent workflow screenshots and test evidence to every project folder.
+- Add workflow diagrams and sample test cases.
+- Improve error handling and input validation.
+- Expand documentation for Projects 01–03 with their exact module-by-module workflows.
+- Continue building practical projects and improving automation skills.
+
+Professional Interests
+
+I am interested in junior AI automation opportunities, freelance projects, and practical collaboration. I am based in Pakistan and open to suitable international opportunities.
+
+Contact
+
+- GitHub: https://github.com/rmh191409-dot
+- LinkedIn: https://www.linkedin.com/in/muhammad-hussain-4bb652258/
+
+---
+
+This portfolio represents personal learning and tested demonstrations. No client deployment is claimed.
