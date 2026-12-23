@@ -24,11 +24,12 @@ Skills & Tools
 - Gmail Automation
 - PDF.co
 - JSON Parser
+- Routers and conditional workflow logic
 - AI Workflow Automation
 
 Portfolio Projects
 
-All six projects have been built and tested.
+All eight projects have been built and tested.
 
 #| Project| Status
 01| "AI-Powered Lead Capture & Qualification" (projects/01-lead-capture-qualification/README.md)| Built & Tested
@@ -37,6 +38,8 @@ All six projects have been built and tested.
 04| "AI Appointment Booking Automation" (projects/04-ai-appointment-booking/README.md)| Built & Tested
 05| "AI-Powered Lead Management & Automated Follow-Up" (projects/05-ai-lead-management/README.md)| Built & Tested
 06| "AI Invoice Processing Automation" (projects/06-ai-invoice-processing/README.md)| Built & Tested
+07| "AI Document Processing & Data Extraction Automation" (projects/07-ai-document-processing/README.md)| Built & Tested
+08| "AI-Powered Customer Support & Order Management System" (projects/08-ai-customer-support-order-management/README.md)| Built & Tested
 
 Project Highlights
 
@@ -64,16 +67,25 @@ Project 06 — Invoice Processing
 
 Gmail → PDF.co → OpenAI → JSON Parser → Google Sheets → Gmail review draft.
 
+Project 07 — Document Processing
+
+Google Drive → PDF.co → OpenAI → JSON Parser → Google Sheets → Gmail report draft.
+
+Project 08 — Customer Support & Order Management
+
+Gmail → OpenAI → JSON Parser → Google Sheets order search → Router → OpenAI → Gmail response draft.
+
 Important Workflow Limitations
 
 - Appointment and customer support workflows prepare drafts rather than automatically sending emails.
 - The lead management workflow prepares follow-up drafts; scheduled sending is not claimed.
 - Invoice payment status is extracted from invoice information and is not independently verified.
+- Order matching depends on the records available in Google Sheets; Project 08 was tested with an order found (#1002) and an order not found (#9999).
 - These are personal portfolio demonstrations, not claimed client deployments.
 
 Professional Interests
 
-Interested in junior AI automation opportunities, freelance projects, and practical collaboration.
+Interested in junior AI automation opportunities, internships, freelance projects, and practical collaboration.
 
 Based in Pakistan and open to suitable international opportunities.
 
